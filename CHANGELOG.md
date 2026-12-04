@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.0
+
+- Breaking: updated to `json` 0.5.0, whose breaking changes reach code using the `Json` that `Jose` re-exports; see its changelog for what replaces what.
+
 ## 0.3.1
 
 - Updated to `leancrypto` 0.5.0.
